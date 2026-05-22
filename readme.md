@@ -1,0 +1,2 @@
+## heads.blend is a Blender file for making pngs of peoples Minecraft heads for Hotdog Water!
+To use, put their skin in the top level folder and name it skin.png. Then render animation and it will be saved as 0001.png in the output folder.
